@@ -8,23 +8,23 @@
 
 | 项目 | 值 |
 |---|---|
-| 文件 | `aaim_1.3.4_amd64.deb` |
-| 版本 | 1.3.4 |
+| 文件 | `aaim_1.3.5_amd64.deb` |
+| 版本 | 1.3.5 |
 | 架构 | amd64（x86_64） |
-| 大小 | 62,493,196 字节（约 59.6 MB） |
-| Installed-Size | 116,664 KB |
+| 大小 | 62,985,364 字节（约 60.1 MB） |
+| Installed-Size | 118,244 KB |
 | 包名 | `aaim` |
 | 依赖 | python3 ≥ 3.10、python3-gi、gir1.2-gtk-4.0、tesseract-ocr、tesseract-ocr-chi-sim |
 | 安装位置 | `/opt/aaim`；`/usr/bin/aaim` 是指向它的软链接 |
 | 用户数据 | `~/.aaim` |
-| 下载地址 | https://wwaye.lanzoue.com/ibgna4fzv35e |
-| 提取密码 | `hqb2` |
-| SHA-256 | `32875f24e8953e56dbda0af1e580ed6782303ca1272fa34486f2ed460ddcc7ca` |
+| 下载地址 | https://wwaye.lanzoue.com/iGToa4h0slef |
+| 提取密码 | `2zmv` |
+| SHA-256 | `64feec5bfbb869b54392b8c4e3b7f7e4e8645106fa7e515935122ae2cb836f85` |
 
 安装：
 
 ```bash
-sudo apt install ./aaim_1.3.4_amd64.deb
+sudo apt install ./aaim_1.3.5_amd64.deb
 ```
 
 用 `apt` 而非 `dpkg -i`，让系统自动补依赖。deb 自带精简 Java 运行时与 Office 的 Python 依赖
