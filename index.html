@@ -293,6 +293,18 @@ footer p.copyright{margin-top:8px;opacity:.7}
 .spec-list code,.spec-list .sha{font-family:var(--mono);font-size:13px;background:var(--card2);padding:2px 7px;border-radius:6px;word-break:break-all}
 .spec-list .sha{display:inline-block;line-height:1.7}
 @media(max-width:680px){.spec-list .row{flex-direction:column;gap:4px}.spec-list .k{width:auto}}
+
+/* 出品：社团艺术字是白色透明底，只能用深色卡片承载 */
+#credits{padding:64px 0;background:#fff}
+.credit-card{display:block;
+  background:linear-gradient(135deg,#0b1a2e,#12233a);border:1px solid rgba(255,255,255,.1);
+  border-radius:24px;padding:34px 40px;box-shadow:0 26px 60px rgba(11,26,46,.22)}
+.credit-card img.club{width:min(100%,540px);height:auto;opacity:1;margin-bottom:14px;filter:drop-shadow(0 6px 20px rgba(0,0,0,.4))}
+.credit-copy{color:#fff}
+.credit-copy b{display:block;font-size:19px;letter-spacing:.04em}
+.credit-copy span{display:block;margin-top:8px;color:#9fb6d2;font-size:13.5px;line-height:1.6}
+@media(max-width:820px){.credit-card{text-align:center;padding:26px 22px}
+  }
 </style>
 </head>
 
@@ -570,6 +582,19 @@ footer p.copyright{margin-top:8px;opacity:.7}
       <div class="step"><div class="n">3</div><div><b>打开、填 Key</b><p>从应用菜单打开 Aaim（也可以在终端敲 <code>aaim</code>），在设置里填接口地址和 API Key。</p></div></div>
     </div>
     <p class="note">卸载：<code>sudo apt remove aaim</code>。用户数据在 <code>~/.aaim</code>，卸载不会删，需要清空就手动删掉这个目录。</p>
+  </div>
+</section>
+
+
+<section id="credits">
+  <div class="wrap">
+    <div class="credit-card">
+      <div class="credit-copy">
+        <img class="club" src="brand/ai-club-white.png" alt="AI 编程社 AI Coding Club">
+        <b>BSSN · AI 编程社 出品</b>
+        <span>Aaim 从这间教室的日常里长出来：<br>学生提需求，学生验收，学生自己用。</span>
+      </div>
+    </div>
   </div>
 </section>
 
