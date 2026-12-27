@@ -19,4 +19,5 @@ Aaim、TS Soft、BSSN、TSAI-OS 等名称与标识不在上述许可范围内。
 | Aaim 桌面版（Windows / Linux） | GPL-3.0 |
 | Aaim 安卓版 | GPL-3.0 |
 | TSAI-AI 应用集 | GPL-3.0 |
-| TSAI-OS / TS SPARK / schoolnews | 应用源码未开源，介绍页内容适用本内容许可 |
+| TS SPARK 希沃助手 | GPL-3.0（源码完整开源，含课堂检测） |
+| TSAI-OS / schoolnews | 应用源码未开源，介绍页内容适用本内容许可 |
